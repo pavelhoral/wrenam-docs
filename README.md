@@ -70,4 +70,3 @@ Quote values that YAML would read as another type, such as `'NO'`.
 
 The macro is implemented by the Asciidoctor extension in `extensions/settings-block-macro.js`, which renders each setting as a definition list item as described in the Component Reference conventions.
 The data files are validated against `extensions/settings.schema.json` during the build; an invalid file is reported as a warning and its settings are not rendered.
-In VS Code, the [YAML extension](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml) validates them while you edit, using the mapping in `.vscode/settings.json`.
